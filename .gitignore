@@ -1,0 +1,9 @@
+# Solo script, prompt e glossari: audio, trascrizioni, dispense e log restano fuori
+/*
+!/.gitignore
+!/*.ps1
+!/*.py
+!/*.bat
+!/prompt_dispensa.txt
+!/glossari/
+!/README.md

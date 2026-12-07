@@ -1,0 +1,5 @@
+PER WHISPER: <Nome materia>. <30-40 nomi e termini più a rischio di essere storpiati, separati da virgole: massimo ~100 parole, Whisper ne legge circa 220 token>
+NOMI: <autori e persone citate, con il nome completo; tra parentesi l'opera o il concetto a cui sono legati>
+OPERE: <facoltativo: titoli delle opere citate>
+TERMINI: <termini tecnici della materia, con la grafia giusta; i termini stranieri con la traduzione, es. eticità (Sittlichkeit)>
+ERRORI WHISPER NOTI: <storpiatura -> forma corretta; separate da punto e virgola, es. Deloc -> di Locke; sorrisciclita -> soddisfacibilità>
