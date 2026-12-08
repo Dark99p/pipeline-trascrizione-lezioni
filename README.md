@@ -72,3 +72,7 @@ reported bugs and missing features. The code was written by Claude Code under th
 ## Related
 
 - [second-brain-universitario](https://github.com/Dark99p/second-brain-universitario) — turns these handouts into an Obsidian knowledge base
+
+## License
+
+[MIT](LICENSE) © 2026 Leonardo Pisana
